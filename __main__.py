@@ -19,7 +19,7 @@ font3 = pygame.font.Font("./fonts/Nexa Bold.otf", 15)
 font4 = pygame.font.Font("./fonts/Nexa Light.otf", 15)
 font5 = pygame.font.Font("./fonts/Inter-VariableFont_slnt,wght.ttf", 14)
 
-import license
+import licensecreation as license
 from values import *
 
 config = {
