@@ -1,0 +1,16 @@
+|===============|
+|=== Non-adapt ===|
+|===============|
+
+Adapting this project, directly or indirectly, via any form, is prohibited. This includes, but is not limited to:
+
+1. Tampering with communication between it and any servers;
+2. Tampering with communication between it and the system kernel;
+3. Tampering with communication between it and disk(s);
+4. Tampering with communication between it and RAM/memory;
+5. Tampering with communication between it and processor(s);
+6. Tampering with communication between it and, built-in or not, system drivers;
+7. Tampering with communication between it and other projects;
+8. Adding additional files (such as .DLL or .EXE) to confuse it and lead to changed execution;
+9. Injecting additional .DLL files into it;
+10. Changing its behaviour in a way not intended by its authors.
