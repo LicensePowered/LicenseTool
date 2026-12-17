@@ -7,6 +7,7 @@ print()
 print()
 
 import pygame
+import pyperclip
 
 pygame.init()
 
@@ -182,6 +183,11 @@ try:
       render()
     elif event.type == pygame.MOUSEBUTTONDOWN:
       click(event)
+    elif event.type == pygame.KEYDOWN:
+      # Ctrl+C
+      if event.unicode == '\x03':
+        pyperclip.copy(license.text)
+        print("License copied to clipboard")
     elif event.type == pygame.QUIT:
       print(2)
       break
