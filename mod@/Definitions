@@ -1,0 +1,11 @@
+|===============|
+|=== Definitions ===|
+|===============|
+
+- To be clearly visible: something clearly visible must not be hidden under a password or payment.
+- [ThisProjectLink]: any instances of this should be replaced with and treated as the following link: <PUT_YOUR_PROJECT_LINK_HERE>
+- Embedding: embedding is the technical doing of including a project within another project; this may be in any of the following forms:
+
+   1. including the project's code, modified or unmodified, within your project;
+   2. including the project's code, modified or unmodified, within a file used to use your project, like a .JAR file;
+   3. including a link, from any source, that upon downloading contains the project's code, modified or unmodified.
