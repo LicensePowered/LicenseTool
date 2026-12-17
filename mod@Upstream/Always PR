@@ -1,0 +1,16 @@
+|==============|
+|=== Always PR ===|
+|==============|
+
+If you're making any changes to the project, always try to create a "pull request" for them.
+A pull request is a submission of changes to the project, asking its managers to integrate them into the project for everyone.
+
+Changes submitted through a Pull Request may not be reverted by the original submitter.
+A pull request may be declined, accepted or on hold. No matter which state it is at, if you create the pull request consisting of all your changes, your use stays legal.
+
+- when the pull request is accepted: the submitted changes are integrated into the original project, and you are free to keep them.
+- when the pull request is declined: the submitted changes are not integrated into the original project, however you are free to keep them.
+- when the pull request is on hold/it is being ignored: the submitted changes are probably not integrated into the original project, however you are free to keep them.
+
+Any of the changes may be removed from the original project at any time.
+However, you are free to keep them.
